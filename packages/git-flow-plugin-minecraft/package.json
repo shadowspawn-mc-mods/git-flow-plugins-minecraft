@@ -14,8 +14,11 @@
     "test": "wireit",
     "typecheck": "wireit"
   },
+  "dependencies": {
+    "yaml": "^2.8.2"
+  },
   "devDependencies": {
-    "@cpdevtools/git-flow": "^1.4.0",
+    "@cpdevtools/git-flow": "^1.5.0",
     "@types/node": "^20.17.11",
     "@typescript-eslint/eslint-plugin": "^8.20.0",
     "@typescript-eslint/parser": "^8.20.0",

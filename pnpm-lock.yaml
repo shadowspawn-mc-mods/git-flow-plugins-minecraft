@@ -9,11 +9,11 @@ importers:
   .:
     devDependencies:
       '@cpdevtools/git-flow':
-        specifier: ^1.4.0
-        version: 1.4.0(chokidar@3.6.0)
+        specifier: ^1.5.0
+        version: 1.5.0(chokidar@3.6.0)
       '@cpdevtools/git-flow-cli':
-        specifier: ^1.4.0
-        version: 1.4.0(chokidar@3.6.0)
+        specifier: ^1.5.0
+        version: 1.5.0(chokidar@3.6.0)
       '@cpdevtools/ts-dev-utilities-cli':
         specifier: ^1.1.6
         version: 1.1.6
@@ -46,10 +46,14 @@ importers:
         version: 0.14.13
 
   packages/git-flow-plugin-minecraft:
+    dependencies:
+      yaml:
+        specifier: ^2.8.2
+        version: 2.9.0
     devDependencies:
       '@cpdevtools/git-flow':
-        specifier: ^1.4.0
-        version: 1.4.0(chokidar@3.6.0)
+        specifier: ^1.5.0
+        version: 1.5.0(chokidar@3.6.0)
       '@types/node':
         specifier: ^20.17.11
         version: 20.19.43
@@ -100,13 +104,13 @@ packages:
     resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==}
     engines: {node: '>=6.9.0'}
 
-  '@cpdevtools/git-flow-cli@1.4.0':
-    resolution: {integrity: sha512-SaVd0DMnxOo4YAPhpQpdgyk2BD5ThPBPqJEMsj06A681vNo328GDVugnZ3JrkoD3ogMwuCv+c8zlshz2xboI9w==, tarball: https://npm.pkg.github.com/download/@cpdevtools/git-flow-cli/1.4.0/5efa4bc5e3ad0331517d2039cbc1f31285501f21}
+  '@cpdevtools/git-flow-cli@1.5.0':
+    resolution: {integrity: sha512-dEyxZgITPOcIJJzYsYsemZTBoYDsgj0audStXJgf+RBo+2wY1JCwtvYgFF0q/+UlzdIvXCn/U94/RYsTDtIF9g==, tarball: https://npm.pkg.github.com/download/@cpdevtools/git-flow-cli/1.5.0/a4ebbbfb58512261516de2929d7268212562955e}
     engines: {node: '>=24'}
     hasBin: true
 
-  '@cpdevtools/git-flow@1.4.0':
-    resolution: {integrity: sha512-RBql8jlf5S1R8bf3FbY5/Zp4X7J6icjAZa985VuwlOvO9To2ftEbA/sQwCNsvkaFrJnZsqwKWwJFoII4WJ1h5Q==, tarball: https://npm.pkg.github.com/download/@cpdevtools/git-flow/1.4.0/26a3ce1d36354b909bda1a836e48d15e5748db38}
+  '@cpdevtools/git-flow@1.5.0':
+    resolution: {integrity: sha512-cC0GxDKB4hP6s4c8uEo4HtV48bE7kcu+VZ3Lpix8uvkMkrf1jNMSa2VtOjyYsaDnNIn4grSq+lQdo7dii0OubQ==, tarball: https://npm.pkg.github.com/download/@cpdevtools/git-flow/1.5.0/b58c2badb5e5ca1942a9dede9639c729e0924ba6}
     engines: {node: '>=24'}
 
   '@cpdevtools/ts-dev-utilities-cli@1.1.6':
@@ -1952,9 +1956,9 @@ snapshots:
 
   '@babel/helper-validator-identifier@7.29.7': {}
 
-  '@cpdevtools/git-flow-cli@1.4.0(chokidar@3.6.0)':
+  '@cpdevtools/git-flow-cli@1.5.0(chokidar@3.6.0)':
     dependencies:
-      '@cpdevtools/git-flow': 1.4.0(chokidar@3.6.0)
+      '@cpdevtools/git-flow': 1.5.0(chokidar@3.6.0)
       '@oclif/core': 4.13.5
       '@oclif/plugin-autocomplete': 3.2.56
       '@oclif/plugin-help': 6.2.58
@@ -1966,7 +1970,7 @@ snapshots:
       - chokidar
       - supports-color
 
-  '@cpdevtools/git-flow@1.4.0(chokidar@3.6.0)':
+  '@cpdevtools/git-flow@1.5.0(chokidar@3.6.0)':
     dependencies:
       '@actions/core': 1.11.1
       '@actions/github': 6.0.1
