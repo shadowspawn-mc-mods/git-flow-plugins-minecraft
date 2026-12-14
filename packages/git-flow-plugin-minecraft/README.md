@@ -6,8 +6,7 @@ A [git-flow](https://github.com/cpdevtools/git-flow) plugin for releasing Minecr
   it to Modrinth and CurseForge;
 - the `modrinth` and `curseforge` registry types for `.publish/registries.yml`.
 
-It needs a git-flow with plugin registry types
-([cpdevtools/git-flow#247](https://github.com/cpdevtools/git-flow/issues/247)).
+It needs git-flow 1.5.0 or later, which lets plugins add registry types.
 
 ## Example: a NeoForge mod
 
