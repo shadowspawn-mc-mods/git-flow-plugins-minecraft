@@ -85,6 +85,7 @@ describe('publishToModrinth', () => {
       changelog: '- Fixed things.',
       game_versions: ['1.21.1'],
       loaders: ['neoforge'],
+      environment: 'client_and_server',
       version_type: 'beta',
       featured: false,
       // Slugs resolved to ids; the CurseForge-only dependency is not listed.
