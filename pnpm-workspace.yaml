@@ -1,6 +1,11 @@
 packages:
   - 'packages/*'
 
+# esbuild (via tsup and vitest) ships its binary as an optional dependency; its
+# install script only checks it, so it does not need to run.
+allowBuilds:
+  esbuild: false
+
 # The git-flow toolchain ships on a prerelease cadence, so its packages are
 # regularly younger than the default release-age cutoff. Exclude them by name:
 # pnpm stops at the first entry matching a package, so a version-pinned entry

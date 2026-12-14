@@ -2,7 +2,13 @@
 
 [git-flow](https://github.com/cpdevtools/git-flow) plugins for releasing Minecraft mods.
 
-Packages live under `packages/`.
+| Package                                                                                | What it does                                                                                                                             |
+| -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| [`@shadowspawn-mc-mods/git-flow-plugin-minecraft`](packages/git-flow-plugin-minecraft) | The `minecraft-mod` artifact type: attaches a mod jar to the GitHub Release and publishes it to Modrinth and CurseForge |
+
+To use a plugin, add it as a devDependency of the mod's workspace root. git-flow finds it by its
+`git-flow-plugin-*` name; there is nothing else to register. See the package README for the
+configuration.
 
 ## Developing
 

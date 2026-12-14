@@ -1,0 +1,5 @@
+artifacts:
+  - type: npm
+    registries:
+      - npm
+      - github-npm

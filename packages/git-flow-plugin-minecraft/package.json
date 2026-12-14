@@ -1,0 +1,86 @@
+{
+  "name": "@shadowspawn-mc-mods/git-flow-plugin-minecraft",
+  "version": "0.0.0-MAIN",
+  "description": "git-flow plugin: release Minecraft mods to Modrinth and CurseForge",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "wireit",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "github.actions.build": "pnpm build",
+    "github.actions.pack": "gitflow pack",
+    "github.actions.test": "pnpm test",
+    "lint": "eslint src",
+    "test": "wireit",
+    "typecheck": "wireit"
+  },
+  "dependencies": {
+    "yaml": "^2.8.2"
+  },
+  "devDependencies": {
+    "@cpdevtools/git-flow": "^1.5.0",
+    "@types/node": "^20.17.11",
+    "@typescript-eslint/eslint-plugin": "^8.20.0",
+    "@typescript-eslint/parser": "^8.20.0",
+    "eslint": "^9.18.0",
+    "prettier": "^3.4.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.8"
+  },
+  "keywords": [
+    "curseforge",
+    "git-flow",
+    "git-flow-plugin",
+    "minecraft",
+    "modrinth",
+    "neoforge"
+  ],
+  "author": "myrddraall",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shadowspawn-mc-mods/git-flow-plugins-minecraft.git",
+    "directory": "packages/git-flow-plugin-minecraft"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "wireit": {
+    "build": {
+      "command": "tsup",
+      "files": [
+        "src/**/*.ts",
+        "tsup.config.ts",
+        "tsconfig.json"
+      ],
+      "output": [
+        "dist/**"
+      ]
+    },
+    "test": {
+      "command": "vitest run",
+      "files": [
+        "src/**/*.ts",
+        "vitest.config.ts"
+      ],
+      "dependencies": [
+        "build"
+      ]
+    },
+    "typecheck": {
+      "command": "tsc --noEmit",
+      "files": [
+        "src/**/*.ts",
+        "tsconfig.json"
+      ]
+    }
+  }
+}
