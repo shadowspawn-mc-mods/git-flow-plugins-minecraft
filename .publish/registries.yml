@@ -1,4 +1,14 @@
 # Registries used when publishing release artifacts.
 # Referenced by each package's release-artifacts.yml (registries: [...]).
 # See registries.example.yml for all supported registry types.
-registries: {}
+registries:
+  npm:
+    type: npm
+    url: https://registry.npmjs.org
+    auth: NPM_TOKEN
+    scope: '@shadowspawn-mc-mods'
+  github-npm:
+    type: npm
+    url: https://npm.pkg.github.com
+    auth: GITHUB_TOKEN
+    scope: '@shadowspawn-mc-mods'
