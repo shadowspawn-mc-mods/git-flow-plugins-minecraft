@@ -99,6 +99,15 @@ export async function publishToModrinth(
     }
   }
 
+  // Modrinth keeps client/server support on each version; its page shows the latest version's.
+  const sides = artifact.environments ?? ['client', 'server'];
+  const environment =
+    sides.includes('client') && sides.includes('server')
+      ? 'client_and_server'
+      : sides.includes('client')
+        ? 'client_only'
+        : 'server_only';
+
   const data = {
     project_id: project,
     version_number: version,
@@ -106,6 +115,7 @@ export async function publishToModrinth(
     changelog,
     game_versions: artifact.minecraft,
     loaders: artifact.loaders,
+    environment,
     version_type: releaseType(version),
     featured: false, // required by Modrinth; it shows featured versions on the project page
     dependencies,
