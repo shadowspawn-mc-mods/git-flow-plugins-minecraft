@@ -14,6 +14,9 @@
     "test": "wireit",
     "typecheck": "wireit"
   },
+  "dependencies": {
+    "yaml": "^2.8.2"
+  },
   "devDependencies": {
     "@cpdevtools/git-flow": "^1.4.0",
     "@types/node": "^20.17.11",
