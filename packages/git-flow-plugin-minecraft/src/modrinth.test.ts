@@ -86,6 +86,7 @@ describe('publishToModrinth', () => {
       game_versions: ['1.21.1'],
       loaders: ['neoforge'],
       version_type: 'beta',
+      featured: false,
       // Slugs resolved to ids; the CurseForge-only dependency is not listed.
       dependencies: [
         { project_id: 'XxWD5pD3', dependency_type: 'required' },

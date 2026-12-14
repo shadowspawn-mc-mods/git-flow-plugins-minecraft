@@ -107,6 +107,7 @@ export async function publishToModrinth(
     game_versions: artifact.minecraft,
     loaders: artifact.loaders,
     version_type: releaseType(version),
+    featured: false, // required by Modrinth; it shows featured versions on the project page
     dependencies,
     file_parts: ['file'],
     primary_file: 'file',
