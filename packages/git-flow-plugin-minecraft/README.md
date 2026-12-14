@@ -50,7 +50,7 @@ artifacts:
     minecraft: ['1.21.1']
     loaders: [neoforge]
     java: [21] # CurseForge only
-    environments: [client, server] # CurseForge only; this is the default
+    environments: [client, server] # where the mod must be installed; this is the default
 
     modrinth:
       project: AbCd1234 # project id or slug
@@ -118,7 +118,8 @@ Tokens:
 2. **upload** attaches the jar to the draft GitHub Release.
 3. **publish**, for each registry:
    - **Modrinth:** `POST /v2/version` with the jar, the version number, the title, the changelog,
-     the Minecraft versions, the loaders, the release channel and the dependencies (slugs resolved
+     the Minecraft versions, the loaders, the environment (`client_and_server`, `client_only` or
+     `server_only`, from `environments`), the release channel and the dependencies (slugs resolved
      to project ids).
    - **CurseForge:** `POST /api/projects/{id}/upload-file` with the jar, the changelog (markdown),
      the title, the release channel, the game version ids for the Minecraft versions, loaders,
@@ -204,7 +205,7 @@ registries:
 | `minecraft`               | yes      | Minecraft versions                                          |
 | `loaders`                 | yes      | e.g. `[neoforge]`                                           |
 | `java`                    | no       | Java versions, for CurseForge                               |
-| `environments`            | no       | `client`, `server`, for CurseForge; defaults to both        |
+| `environments`            | no       | `client`, `server`; defaults to both                        |
 | `modrinth.project`        | for Modrinth   | Project id or slug                                    |
 | `curseforge.project`      | for CurseForge | Project id                                            |
 | `dependencies[].modrinth` | no       | Modrinth project id or slug                                 |
